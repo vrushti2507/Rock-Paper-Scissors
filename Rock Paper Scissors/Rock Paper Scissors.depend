@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1775159352 source:c:\users\manis\onedrive\desktop\codes\c\project 1\rock paper scissors\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
